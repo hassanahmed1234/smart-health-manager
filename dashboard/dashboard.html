@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HealthMate Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="logo">HealthMate</h2>
+    <ul>
+      <li>🏠 Dashboard</li>
+      <li>📄 Upload Report</li>
+      <li>❤️ Add Vitals</li>
+      <li>⏱ Timeline</li>
+    </ul>
+    <button id="logoutbtn">Logout</button>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+    <h1>Welcome Back 👋</h1>
+        <button id="addMemberBtn" class="add-btn">+ Add Family Member</button>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Total Members</h3>
+        <p id="totalmembers">0</p>
+      </div>
+
+      <div class="card">
+        <h3>Health Status</h3>
+        <p class="status">Stable ✅</p>
+      </div>
+    </div>
+
+
+
+<div id="membersContainer" class="members-grid"></div>
+
+<!-- Modal -->
+<div id="memberModal" class="modal">
+  <div class="modal-content">
+    <h2>Add Family Member</h2>
+    
+    <input type="text" id="memberName" placeholder="Member Name">
+    <input type="text" id="relation" placeholder="Relation">
+    <input type="text" id="age" placeholder="Age">
+
+    <button id="saveMemberBtn">Save Member</button>
+    <button id="closeModal">Cancel</button>
+  </div>
+</div>
+
+
+  </main>
+
+</div>
+
+
+<script type="module" src="dashboard.js"></script>
+</body>
+</html>

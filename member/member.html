@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Member Dashboard</title>
+  <link rel="stylesheet" href="member.css">
+</head>
+<body>
+
+   
+
+  <div class="member-dashboard">
+     <button id="backbtn" class="backbtn">Back</button>
+    <h1 id="memberName">Member</h1>
+
+    <button id="addReportBtn">+ Add Report</button>
+
+    <div id="reportsContainer"></div>
+  </div>
+
+  <!-- Modal -->
+  <div id="reportModal" class="modal">
+    <div class="modal-content">
+      <h2>Upload Report</h2>
+      <input type="text" id="reportTitle" placeholder="Report Title">
+      <input type="file" id="reportFile">
+      <button id="saveReport">Save</button>
+      <button id="close">close</button>
+    </div>
+  </div>
+
+  <script type="module" src="member.js"></script>
+</body>
+</html>
