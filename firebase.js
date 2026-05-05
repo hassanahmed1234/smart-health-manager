@@ -9,9 +9,7 @@
    query, where,
   getDocs   } from "https://www.gstatic.com/firebasejs/12.9.0/firebase-firestore.js";
 
-import dotenv from 'dotenv'
 
-dotenv.config()
 
   // Your web app's Firebase configuration
   // For Firebase JS SDK v7.20.0 and later, measurementId is optional

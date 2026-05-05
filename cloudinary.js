@@ -1,7 +1,11 @@
 const url = 'https://api.cloudinary.com/v1_1/dqxdbaet1/image/upload';
 
-let apikey = '212833315186146'
-let apisecret = 'st491gcziaAj9QqMa7amr-EjMP0'
+import dotenv from 'dotenv'
+
+dotenv.config()
+
+let apikey = process.env.cloudinaryapikey
+let apisecret = process.env.cloudinaryapisecret
 
 export async function uploadToCloudinary(formData) {
 
