@@ -1,0 +1,23 @@
+{
+  "name": "healthmate",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/hassanahmed1234/smart-health-manager#readme",
+  "bugs": {
+    "url": "https://github.com/hassanahmed1234/smart-health-manager/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hassanahmed1234/smart-health-manager.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "cloudinary.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}

@@ -9,18 +9,20 @@
    query, where,
   getDocs   } from "https://www.gstatic.com/firebasejs/12.9.0/firebase-firestore.js";
 
+import dotenv from 'dotenv'
 
+dotenv.config()
 
   // Your web app's Firebase configuration
   // For Firebase JS SDK v7.20.0 and later, measurementId is optional
   const firebaseConfig = {
-    apiKey: "AIzaSyAHNfMo3-p-J-8ZdPwnYklakdjpC6jEWc0",
-    authDomain: "healthmate-650aa.firebaseapp.com",
-    projectId: "healthmate-650aa",
-    storageBucket: "healthmate-650aa.firebasestorage.app",
-    messagingSenderId: "1011385996981",
-    appId: "1:1011385996981:web:b50f9e85d1e442452e50fc",
-    measurementId: "G-3BCYNBL8K5"
+    apiKey: process.env.apiKey,
+    authDomain: process.env.authDomain,
+    projectId: process.env.projectId,
+    storageBucket:process.env.storageBucket ,
+    messagingSenderId:process.env.messagingSenderId,
+    appId: process.env.appId,
+    measurementId: process.env.measurementId
   };
 
   // Initialize Firebase
